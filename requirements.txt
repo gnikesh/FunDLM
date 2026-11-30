@@ -1,0 +1,12 @@
+# PyTorch for CUDA 12.4. For another CUDA version, install the matching PyTorch build first.
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+transformers==4.49.0
+peft==0.14.0
+datasets==3.3.2
+pandas
+numpy
+scikit-learn
+
+# Install these two after the packages above (they are built against the installed PyTorch):
+#   pip install mamba-ssm==2.2.4 causal-conv1d==1.5.0.post8 --no-build-isolation

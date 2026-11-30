@@ -1,0 +1,34 @@
+##fileformat=VCFv4.2
+##contig=<ID=chrI,length=230218>
+##INFO=<ID=EFFECT,Number=1,Type=String,Description="missense or synonymous">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+chrI	13697	.	C	T	.	.	EFFECT=missense
+chrI	37694	.	A	G	.	.	EFFECT=synonymous
+chrI	42903	.	A	G	.	.	EFFECT=missense
+chrI	54613	.	T	A	.	.	EFFECT=synonymous
+chrI	57584	.	G	A	.	.	EFFECT=synonymous
+chrI	58158	.	T	C	.	.	EFFECT=missense
+chrI	62323	.	C	A	.	.	EFFECT=synonymous
+chrI	64081	.	T	A	.	.	EFFECT=synonymous
+chrI	64412	.	A	G	.	.	EFFECT=missense
+chrI	72960	.	A	C	.	.	EFFECT=missense
+chrI	74110	.	T	C	.	.	EFFECT=synonymous
+chrI	77939	.	C	T	.	.	EFFECT=missense
+chrI	79774	.	G	A	.	.	EFFECT=synonymous
+chrI	130382	.	C	T	.	.	EFFECT=synonymous
+chrI	140295	.	A	C	.	.	EFFECT=synonymous
+chrI	140642	.	A	T	.	.	EFFECT=missense
+chrI	141388	.	C	G	.	.	EFFECT=missense
+chrI	141410	.	C	T	.	.	EFFECT=missense
+chrI	147450	.	T	G	.	.	EFFECT=synonymous
+chrI	149652	.	T	G	.	.	EFFECT=synonymous
+chrI	150031	.	C	T	.	.	EFFECT=missense
+chrI	153657	.	A	C	.	.	EFFECT=missense
+chrI	157140	.	T	C	.	.	EFFECT=missense
+chrI	157232	.	T	C	.	.	EFFECT=missense
+chrI	157341	.	T	G	.	.	EFFECT=missense
+chrI	157845	.	T	G	.	.	EFFECT=missense
+chrI	169380	.	A	T	.	.	EFFECT=synonymous
+chrI	170732	.	T	G	.	.	EFFECT=synonymous
+chrI	175025	.	C	G	.	.	EFFECT=synonymous
+chrI	193077	.	A	G	.	.	EFFECT=synonymous

@@ -1,0 +1,18 @@
+# Results written by the example scripts
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Tools and editors
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+wandb/
+*.log
