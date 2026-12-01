@@ -23,7 +23,7 @@ model = AutoModelForMaskedLM.from_pretrained(MODEL, trust_remote_code=True)
 model = model.cuda().eval()
 
 # Take one 1,024-bp yeast sequence from the sample data.
-table = pd.read_csv("sample_data/yeast_variants.tsv", sep="\t")
+table = pd.read_csv("sample_data/yeast_missense.tsv", sep="\t")
 sequence = table["sequences"][0]
 position = 511                      # we hide the 512th base (Python counts from 0)
 true_base = sequence[position]

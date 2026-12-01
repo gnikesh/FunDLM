@@ -127,8 +127,12 @@ From a table that already contains the DNA window around each variant:
 
 ```bash
 python examples/03_score_variants.py \
-    --table sample_data/yeast_variants.tsv \
-    --output outputs/yeast_variant_scores.tsv
+    --table sample_data/yeast_missense.tsv \
+    --output outputs/yeast_missense_scores.tsv
+
+python examples/03_score_variants.py \
+    --table sample_data/yeast_synonymous.tsv \
+    --output outputs/yeast_synonymous_scores.tsv
 ```
 
 From a VCF file and its genome FASTA file:
@@ -139,10 +143,14 @@ python examples/03_score_variants.py \
     --output outputs/yeast_chrI_scores.tsv
 ```
 
-The sample table holds 200 yeast missense variants that are linked to a phenotype
-(`label` 1) and 200 synonymous variants (`label` 0). Because the labels are given, the
-script also prints how well the scores separate the two groups (AUROC, about 0.86 with
-FunDLM-Small-1024bp on this sample).
+The output is the input table with the column `zeroShotScore` added (the long `sequences`
+column is left out).
+
+The sample data has two tables from the yeast benchmark of the paper:
+`yeast_missense.tsv` (200 missense variants that are linked to a phenotype) and
+`yeast_synonymous.tsv` (200 synonymous variants, which change the DNA but not the protein).
+With FunDLM-Small-1024bp the median score is about -4.1 for the missense variants and about
+-0.1 for the synonymous variants.
 
 With a 512bp model, the windows in the table must be 512 bases long (variant at base 256).
 For a VCF file add `--window 512`.

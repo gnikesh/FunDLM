@@ -9,18 +9,19 @@ All DNA windows are 1,024 bases long and are written on the forward strand.
 
 | File | Contents |
 |---|---|
-| `yeast_variants.tsv` | 400 single-base variants of *Saccharomyces cerevisiae* S288C with the DNA window around each one |
+| `yeast_missense.tsv` | 200 single-base missense variants of *Saccharomyces cerevisiae* S288C that are linked to a phenotype, with the DNA window around each one |
+| `yeast_synonymous.tsv` | 200 single-base synonymous variants of the same genome (they change the DNA but not the protein), with the DNA window around each one |
 | `yeast_chrI.fa` | chromosome I of the S288C reference genome (NCBI NC_001133.9, 230,218 bp) |
-| `yeast_chrI.vcf` | 30 of the benchmark variants that lie on chromosome I, as a VCF file |
+| `yeast_chrI.vcf` | 30 of the benchmark variants that lie on chromosome I (15 missense, 15 synonymous), as a VCF file |
 
-Columns of `yeast_variants.tsv` (tab-separated):
+The two tables are random rows of the two benchmark files of the paper and have the same
+columns (tab-separated):
 
 | Column | Meaning |
 |---|---|
 | `chr`, `pos` | chromosome and position of the variant (positions start at 1) |
 | `start`, `end` | where the window lies on the chromosome (start counted from 0, end not included) |
 | `ref`, `alt` | reference base and alternative base |
-| `label` | 1 = missense variant linked to a phenotype (200 variants), 0 = synonymous variant (200 variants) |
 | `sequences` | the 1,024-bp reference window; the variant is base number 512 |
 
 ## Fine-tuning: centromeres of the blast fungus isolate B71

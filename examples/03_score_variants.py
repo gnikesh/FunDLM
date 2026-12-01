@@ -16,8 +16,8 @@ Two kinds of input are accepted:
    of a 1,024-bp window, or base number 256 of a 512-bp window).
 
     python examples/03_score_variants.py \
-        --table sample_data/yeast_variants.tsv \
-        --output outputs/yeast_variant_scores.tsv
+        --table sample_data/yeast_missense.tsv \
+        --output outputs/yeast_missense_scores.tsv
 
 2. A VCF file plus the genome FASTA file it refers to. The windows are cut for you.
 
@@ -34,7 +34,6 @@ import os
 import numpy as np
 import pandas as pd
 import torch
-from sklearn.metrics import roc_auc_score
 from transformers import AutoModelForMaskedLM, AutoTokenizer
 
 
@@ -128,11 +127,3 @@ variants["zeroShotScore"] = np.log(alt_probability / ref_probability)
 os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
 variants.drop(columns="sequences").to_csv(args.output, sep="\t", index=False)
 print(f"Saved scores to {args.output}")
-
-# 6. If the table says which variants are harmful (label 1) and which are harmless
-#    (label 0), report how well the score separates them. AUROC is 1.0 for a perfect
-#    separation and 0.5 for random guessing. Harmful variants get low scores, so we
-#    flip the sign of the score.
-if "label" in variants.columns:
-    auroc = roc_auc_score(variants["label"], -variants["zeroShotScore"])
-    print(f"AUROC (label 1 against label 0): {auroc:.3f}")
