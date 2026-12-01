@@ -252,9 +252,12 @@ in [pretrain/](pretrain/README.md). Use it to train a model on your own genomes.
 
 ## License and acknowledgements
 
-The code is released under the MIT License ([LICENSE](LICENSE)).
+The code in this repository is released under the MIT License ([LICENSE](LICENSE)), except
+the three model code files in `pretrain/model/`, which are released under the Apache
+License 2.0 ([pretrain/model/LICENSE](pretrain/model/LICENSE)).
 
 FunDLM uses the Caduceus architecture
 ([Schiff et al. 2024](https://github.com/kuleshov-group/caduceus)) with Mamba-2 blocks, as
-PlantCAD2 does for plants. The files in `pretrain/model/` are the model code that is stored
-with the released models on Hugging Face.
+PlantCAD2 does for plants. The model code in `pretrain/model/` is the code released with
+PlantCAD2 (see [pretrain/model/README.md](pretrain/model/README.md)); the same files are
+stored with the FunDLM models on Hugging Face.

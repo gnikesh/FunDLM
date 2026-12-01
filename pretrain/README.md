@@ -10,7 +10,7 @@ released models, see the examples in the main [README](../README.md).
 | `pretrain.sh` | starts `pretrain.py` with the settings of the paper |
 | `make_windows.py` | cuts a genome FASTA file into DNA windows |
 | `make_dataset.py` | filters the windows and bundles them into a training dataset |
-| `model/` | the model code, its settings (`config.json`) and the tokenizer |
+| `model/` | the model code, its settings (`config.json`) and the tokenizer (see [model/README.md](model/README.md)) |
 
 ## Train on the released datasets
 
